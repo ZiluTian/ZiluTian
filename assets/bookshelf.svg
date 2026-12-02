@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="184" viewBox="0 0 720 184" role="img" aria-labelledby="title description">
   <title id="title">Zilu Tian's bookshelf</title>
-  <desc id="description">Five colored books sit on the left of a wooden shelf. The right side is empty, with room for future books.</desc>
+  <desc id="description">Five colored books sit on a wooden shelf. A tiny ASCII cat sits at the far right, leaving room for future books.</desc>
   <defs>
     <linearGradient id="back" x2="0%" y2="100%">
       <stop stop-color="#292621"/>
@@ -18,7 +18,7 @@
     </linearGradient>
   </defs>
 
-  <!-- The right side of the bay is deliberately unoccupied. -->
+  <!-- Leave space between the books and the cat for future volumes. -->
   <rect x="10" y="9" width="700" height="166" rx="8" fill="#513725"/>
   <rect x="22" y="21" width="676" height="138" rx="2" fill="url(#back)"/>
   <path d="M22 21h676v8H22zM22 29h12v111H22zM686 29h12v111h-12z" fill="#181510" opacity=".35"/>
@@ -86,6 +86,12 @@
       <text x="13" y="56">BUBBLES</text>
       <text x="13" y="83" font-size="10">05</text>
     </g>
+  </g>
+
+  <g fill="#efc89e" font-family="ui-monospace, Consolas, monospace" font-size="14" text-anchor="middle" aria-hidden="true">
+    <text x="651" y="114">/\_/\</text>
+    <text x="651" y="130">( o.o )</text>
+    <text x="651" y="146">&gt; ^ &lt;</text>
   </g>
 
   <!-- The front lip overlaps the base of every book. -->
