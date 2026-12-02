@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 186" width="280" height="186" role="img" aria-label="Pipeline Bubbles: LLM inference scheduling">
+  <rect x="1" y="1" width="278" height="184" rx="9" fill="#ffd9de" stroke="#4a1723"/>
+  <path d="M12 2v182" stroke="#4a1723" opacity=".3"/>
+  <g fill="#4a1723" font-family="Arial, sans-serif">
+    <text x="30" y="30" font-size="12" letter-spacing="2">ZT  /  FIELD LIBRARY</text><text x="232" y="30" font-size="13">05</text>
+    <path d="M30 40h220" stroke="#4a1723" opacity=".45"/>
+    <g color="#4a1723"><path d="M32 80h216" stroke="currentColor" stroke-width="2" stroke-dasharray="3 7" opacity=".4"/><circle cx="70" cy="80" r="17" fill="#ffd9de" stroke="currentColor" stroke-width="2"/><circle cx="70" cy="80" r="4.5" opacity=".9"/><circle cx="118" cy="80" r="12" fill="#ffd9de" stroke="currentColor" stroke-width="2"/><circle cx="118" cy="80" r="3.5" opacity=".9"/><circle cx="157" cy="80" r="9" fill="#ffd9de" stroke="currentColor" stroke-width="2"/><circle cx="157" cy="80" r="2.7" opacity=".9"/><circle cx="189" cy="80" r="6.5" fill="#ffd9de" stroke="currentColor" stroke-width="2"/><circle cx="189" cy="80" r="2" opacity=".9"/><path d="M228 80h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></g>
+    <text x="29" y="141" font-size="25" font-weight="700">Pipeline Bubbles</text>
+    <text x="30" y="166" font-size="16">LLM inference scheduling</text>
+  </g>
+</svg>

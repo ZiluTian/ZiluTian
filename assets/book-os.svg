@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 186" width="280" height="186" role="img" aria-label="Build your own OS: From boot to HTTP, in C++20">
+  <rect x="1" y="1" width="278" height="184" rx="9" fill="#cfe4ff" stroke="#16324f"/>
+  <path d="M12 2v182" stroke="#16324f" opacity=".3"/>
+  <g fill="#16324f" font-family="Arial, sans-serif">
+    <text x="30" y="30" font-size="12" letter-spacing="2">ZT  /  FIELD LIBRARY</text><text x="232" y="30" font-size="13">04</text>
+    <path d="M30 40h220" stroke="#16324f" opacity=".45"/>
+    <g color="#16324f"><rect x="64" y="52" width="152" height="56" rx="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M64 68h152" stroke="currentColor" stroke-width="2" opacity=".45"/><circle cx="74" cy="60" r="2.2" opacity=".8"/><circle cx="82" cy="60" r="2.2" opacity=".55"/><rect x="76" y="78" width="86" height="5" rx="2.5" opacity=".55"/><rect x="76" y="88" width="116" height="5" rx="2.5" opacity=".55"/><path d="M76 98l6 4-6 4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="88" y="99" width="38" height="5" rx="2.5" opacity=".8"/><rect x="132" y="97" width="6" height="9" opacity=".9"/></g>
+    <text x="29" y="141" font-size="25" font-weight="700">Build your own OS</text>
+    <text x="30" y="166" font-size="16">From boot to HTTP, in C++20</text>
+  </g>
+</svg>
