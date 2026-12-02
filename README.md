@@ -3,16 +3,13 @@
 I work on AI inference, compilers, and databases. PhD (EPFL).
 
 ```text
-       .----.                 ___   ___
-     .'# # # '.              /   \_/   \
-    / # # # #  \            /  /\/ \ \  \
-    \  # # # # /            \_/ | \ | \_/
-     '._#_#_.'                  |==X=|
-        \ /                     | / \|
-        | |     o               |____|
-        |_|
-
-       TENNIS                   AIKIDO
+┌─[ zilu@baseline:~ ]────────────────────────┐
+│ $ ./day.sh                                 │
+│   coding   12/12 kernels pass             ✓│
+│   tennis   cross-court drop shot          ✓│
+│   aikido   strike absorbed, ukemi         ✓│
+│ █                                          │
+└────────────────────────────────────────────┘
 ```
 
 **On this page:** [Books](#books) · [Projects](#projects) · [Research](#selected-publications)
