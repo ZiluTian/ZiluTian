@@ -14,13 +14,7 @@ $ trace request
 
 ## Books
 
-<p>
-<a href="https://github.com/ZiluTian/ai-infra-prep"><img src="assets/book-infra.svg" width="128" alt="Read LLM Inference: 大模型推理部署与加速"></a>
-<a href="https://zilutian.github.io/vlm-book/"><img src="assets/book-vlm.svg" width="128" alt="Read From BEV to Tokens: The VLM Handbook"></a>
-<a href="https://zilutian.github.io/minishield/"><img src="assets/book-llvm.svg" width="128" alt="Read MiniShield: The Study Fieldnotes"></a>
-<a href="https://zilutian.github.io/mini-os/"><img src="assets/book-os.svg" width="128" alt="Read Build your own OS: From boot to HTTP, in C++20"></a>
-<a href="https://zilutian.github.io/live-pipeline-bubbles/"><img src="assets/book-bubbles.svg" width="128" alt="Read Pipeline Bubbles: LLM inference scheduling"></a>
-</p>
+<img src="assets/bookshelf.svg" width="720" alt="Five books standing on a wooden shelf, with space for more on the right. Book links are listed below.">
 
 - **[大模型推理部署与加速](https://github.com/ZiluTian/ai-infra-prep)** · Chinese · Explore LLM inference from KV caching to distributed serving in runnable labs.
 - **[From BEV to Tokens](https://zilutian.github.io/vlm-book/)** · Follow the tensor shapes from image features to language tokens. [Source](https://github.com/ZiluTian/vlm-book).
