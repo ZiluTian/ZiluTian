@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="184" viewBox="0 0 720 184" role="img" aria-labelledby="title description">
   <title id="title">Zilu Tian's bookshelf</title>
-  <desc id="description">Five colored books sit on the left of a wooden shelf. The right side is empty, with room for future books.</desc>
+  <desc id="description">Six colored books stand on a wooden shelf, newest first from the left. The right side has room for future books.</desc>
   <defs>
     <linearGradient id="back" x2="0%" y2="100%">
       <stop stop-color="#292621"/>
@@ -18,7 +18,7 @@
     </linearGradient>
   </defs>
 
-  <!-- The right side of the bay is deliberately unoccupied. -->
+  <!-- Books 01-06 fill the left bay; the right side is still free for future volumes. -->
   <rect x="10" y="9" width="700" height="166" rx="8" fill="#513725"/>
   <rect x="22" y="21" width="676" height="138" rx="2" fill="url(#back)"/>
   <path d="M22 21h676v8H22zM22 29h12v111H22zM686 29h12v111h-12z" fill="#181510" opacity=".35"/>
@@ -28,10 +28,10 @@
   </g>
   <path d="M34 140h652l12 19H22z" fill="#9a6b45"/>
   <path d="M36 147h648M30 154h660" fill="none" stroke="#d5a87a" opacity=".45"/>
-  <path d="M48 153h418" fill="none" stroke="#241a13" stroke-width="7" stroke-linecap="round" opacity=".35"/>
+  <path d="M48 153h505" fill="none" stroke="#241a13" stroke-width="7" stroke-linecap="round" opacity=".35"/>
 
   <g font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(48 42)" fill="#123b36">
+    <g transform="translate(399 42)" fill="#123b36">
       <rect width="75" height="111" rx="4" fill="#adf3d8"/>
       <rect width="75" height="111" rx="4" fill="url(#binding)"/>
       <path d="M6 1v109M13 78h51" stroke="#123b36" opacity=".35"/>
@@ -40,7 +40,7 @@
       <text x="13" y="66" font-size="10.5">INFERENCE</text>
       <text x="13" y="96" font-size="10">01</text>
     </g>
-    <g transform="translate(127 52)" fill="#302751">
+    <g transform="translate(318 52)" fill="#302751">
       <rect width="77" height="101" rx="4" fill="#e0d8ff"/>
       <rect width="77" height="101" rx="4" fill="url(#binding)"/>
       <path d="M6 1v99M13 68h53" stroke="#302751" opacity=".35"/>
@@ -49,7 +49,7 @@
       <text x="13" y="58">TOKENS</text>
       <text x="13" y="86" font-size="10">02</text>
     </g>
-    <g transform="translate(208 37)" fill="#482e17">
+    <g transform="translate(478 37)" fill="#482e17">
       <rect width="73" height="116" rx="4" fill="#ffdda8"/>
       <rect width="73" height="116" rx="4" fill="url(#binding)"/>
       <path d="M6 1v114M13 83h49" stroke="#482e17" opacity=".35"/>
@@ -62,7 +62,7 @@
       <text x="13" y="71">SHIELD</text>
       <text x="13" y="101" font-size="10">03</text>
     </g>
-    <g transform="translate(285 46)" fill="#16324f">
+    <g transform="translate(227 46)" fill="#16324f">
       <rect width="87" height="107" rx="4" fill="#cfe4ff"/>
       <rect width="87" height="107" rx="4" fill="url(#binding)"/>
       <path d="M6 1v105M13 74h63" stroke="#16324f" opacity=".35"/>
@@ -72,7 +72,7 @@
       <text x="13" y="65">OWN OS</text>
       <text x="13" y="92" font-size="10">04</text>
     </g>
-    <g transform="translate(376 55)" fill="#4a1723">
+    <g transform="translate(136 55)" fill="#4a1723">
       <rect width="87" height="98" rx="4" fill="#ffd9de"/>
       <rect width="87" height="98" rx="4" fill="url(#binding)"/>
       <path d="M6 1v96M13 65h63" stroke="#4a1723" opacity=".35"/>
@@ -85,6 +85,15 @@
       <text x="13" y="42">PIPELINE</text>
       <text x="13" y="56">BUBBLES</text>
       <text x="13" y="83" font-size="10">05</text>
+    </g>
+    <g transform="translate(48 47)" fill="#0e3a45">
+      <rect width="84" height="106" rx="4" fill="#b8ecf5"/>
+      <rect width="84" height="106" rx="4" fill="url(#binding)"/>
+      <path d="M6 1v104M13 73h60" stroke="#0e3a45" opacity=".35"/>
+      <path d="M24 16l-8 8 8 8M36 16l8 8-8 8M31 14l-8 22" fill="none" stroke="#0e3a45" stroke-width="1.5"/>
+      <text x="13" y="50">CONCEPTS</text>
+      <text x="13" y="64" font-size="10.5">IN C++</text>
+      <text x="13" y="91" font-size="10">06</text>
     </g>
   </g>
 

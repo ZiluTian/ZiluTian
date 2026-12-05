@@ -18,13 +18,14 @@ I work on AI inference, compilers, and databases. PhD (EPFL).
 
 ## Books
 
-<img src="assets/bookshelf.svg" width="720" alt="Five books standing on a wooden shelf, with space for more on the right. Book links are listed below.">
+<img src="assets/bookshelf.svg" width="720" alt="Six books standing on a wooden shelf, with space for more on the right. Book links are listed below.">
 
-- **[大模型推理部署与加速](https://github.com/ZiluTian/ai-infra-prep)** · Chinese · Explore LLM inference from KV caching to distributed serving in runnable labs.
-- **[From BEV to Tokens](https://zilutian.github.io/vlm-book/)** · Follow the tensor shapes from image features to language tokens. [Source](https://github.com/ZiluTian/vlm-book).
-- **[MiniShield](https://zilutian.github.io/minishield/)** · Build LLVM passes in C++, from foundations to hardening. [Source](https://github.com/ZiluTian/minishield).
-- **[Build your own OS](https://zilutian.github.io/mini-os/)** · Build a C++20 operating system, from the first context switch to HTTP. [Source](https://github.com/ZiluTian/mini-os).
+- **[concepts-in-cpp](https://ZiluTian.github.io/concepts-in-cpp/)** · Study modern C++20/23/26 through a primer and nine runnable, self-checking chapters. [Source](https://github.com/ZiluTian/concepts-in-cpp).
 - **[Pipeline Bubbles](https://zilutian.github.io/live-pipeline-bubbles/)** · Watch a live inference engine handle prefill, decode, and batching. [Source](https://github.com/ZiluTian/live-pipeline-bubbles).
+- **[Build your own OS](https://zilutian.github.io/mini-os/)** · Build a C++20 operating system, from the first context switch to HTTP. [Source](https://github.com/ZiluTian/mini-os).
+- **[From BEV to Tokens](https://zilutian.github.io/vlm-book/)** · Follow the tensor shapes from image features to language tokens. [Source](https://github.com/ZiluTian/vlm-book).
+- **[大模型推理部署与加速](https://github.com/ZiluTian/ai-infra-prep)** · Chinese · Explore LLM inference from KV caching to distributed serving in runnable labs.
+- **[MiniShield](https://zilutian.github.io/minishield/)** · Build LLVM passes in C++, from foundations to hardening. [Source](https://github.com/ZiluTian/minishield).
 
 ## Projects
 
