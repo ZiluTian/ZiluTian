@@ -12,7 +12,7 @@ I work on AI inference, compilers, and databases. PhD (EPFL).
 └────────────────────────────────────────────┘
 ```
 
-**On this page:** [What's new](#whats-new) · [Books](#books) · [Projects](#projects) · [Research](#selected-publications)
+**On this page:** [What's new](#whats-new) · [Bits & Bytes](https://zilutian.github.io/BitsAndBytes/) · [Books](#books) · [Projects](#projects) · [Research](#selected-publications)
 
 ---
 
