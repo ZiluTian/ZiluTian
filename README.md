@@ -41,9 +41,7 @@ I work on AI inference, compilers, and databases. PhD (EPFL).
 - **[watup-llm](https://github.com/ZiluTian/watup-llm)** — Follow the transformer decode hot path through a 12-kernel CUDA GEMV ladder, with cache-cold measurements on an RTX 5090.
 - **[it-assistant](https://github.com/ZiluTian/it-assistant)** — Serving Qwen3.8-27B on two GTX 1080 Ti cards: **26.1 vs. 15.4 tok/s** with the model's own MTP head. A separate 4B draft model was slower in that setup. [Benchmark methodology](https://github.com/ZiluTian/it-assistant/blob/main/BENCHMARKS.md).
 - **[RegularPathQuery](https://github.com/ZiluTian/RegularPathQuery)** — An output-sensitive C++ graph query engine with parallel execution (ICDT 2026).
-- **[mini-os](https://github.com/ZiluTian/mini-os)** — A working OS in C++20: coroutines as processes, a paged address space, 47 syscalls. 23 chapters, a 42-test suite; the cumulative tree builds on Windows and Linux.
 - **[live-pipeline-bubbles](https://github.com/ZiluTian/live-pipeline-bubbles)** — A live monitor for a running LLM inference engine: follows real in-flight requests through queue → prefill → decode and detects six bubble conditions from engine metrics.
-- **[minishield](https://github.com/ZiluTian/minishield)** — An LLVM New Pass Manager plugin. Stats, CFG analysis, and eligibility checks are implemented; the flattening rewrite is still stubbed in the plugin, with the design covered in the book.
 - **[torch-hostdev-lint](https://github.com/ZiluTian/torch-hostdev-lint)** — A static PyTorch linter for CPU↔GPU syncs hidden in hot loops.
 - **[gitlab-mr-tracker](https://github.com/ZiluTian/gitlab-mr-tracker)** — A terminal dashboard that follows GitLab CI and discussion as a merge request's head changes.
 
