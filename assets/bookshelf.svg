@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="184" viewBox="0 0 720 184" role="img" aria-labelledby="title description">
   <title id="title">Zilu Tian's bookshelf</title>
-  <desc id="description">Seven books stand on a wooden shelf, newest first, with The Matrix Book on the left.</desc>
+  <desc id="description">Seven books stand on a wooden shelf, newest first, with Matrix on the left.</desc>
   <defs>
     <linearGradient id="back" x2="0%" y2="100%">
       <stop stop-color="#292621"/>
@@ -103,8 +103,7 @@
         <rect x="16" y="13" width="24" height="24" rx="1"/>
         <path d="M22 13v24m6-24v24m6-24v24M16 19h24m-24 6h24m-24 6h24"/>
       </g>
-      <text x="13" y="52">MATRIX</text>
-      <text x="13" y="67">BOOK</text>
+      <text x="13" y="63">MATRIX</text>
       <text x="13" y="97" font-size="10">07</text>
     </g>
   </g>

@@ -20,15 +20,15 @@ I work on AI inference, compilers, and databases. PhD (EPFL).
 
 > **Dec 10, 2026 · New book**
 >
-> I just published **The Matrix Book**. Start with an 8-bit counter, follow it from Verilog to layout, then run Pico-LLM’s matrix multiplies on a simulated 4×4 tensor tile.
+> I just published **Matrix**. Start with an 8-bit counter, follow it from Verilog to layout, then run Pico-LLM’s matrix multiplies on a simulated 4×4 tensor tile.
 >
 > [Read the book](https://zilutian.github.io/Matrix/matrix-book.html) · [Run the labs](https://github.com/ZiluTian/Matrix#1-run-a-matrix-multiply)
 
 ## Books
 
-<img src="assets/bookshelf.svg" width="720" alt="Seven books on a wooden shelf, newest first, with The Matrix Book on the left. Book links are listed below.">
+<img src="assets/bookshelf.svg" width="720" alt="Seven books on a wooden shelf, newest first, with Matrix on the left. Book links are listed below.">
 
-- **[The Matrix Book](https://zilutian.github.io/Matrix/matrix-book.html)** · A hands-on guide to chip design, from a counter and GPU warps to running Pico-LLM on a simulated tensor tile. [Source and labs](https://github.com/ZiluTian/Matrix).
+- **[Matrix](https://zilutian.github.io/Matrix/matrix-book.html)** · A hands-on guide to chip design, from a counter and GPU warps to running Pico-LLM on a simulated tensor tile. [Source and labs](https://github.com/ZiluTian/Matrix).
 - **[concepts-in-cpp](https://ZiluTian.github.io/concepts-in-cpp/)** · Study modern C++20/23/26 through a primer and nine runnable, self-checking chapters. [Source](https://github.com/ZiluTian/concepts-in-cpp).
 - **[Pipeline Bubbles](https://zilutian.github.io/live-pipeline-bubbles/)** · Watch a live inference engine handle prefill, decode, and batching. [Source](https://github.com/ZiluTian/live-pipeline-bubbles).
 - **[Build your own OS](https://zilutian.github.io/mini-os/)** · Build a C++20 operating system, from the first context switch to HTTP. [Source](https://github.com/ZiluTian/mini-os).
