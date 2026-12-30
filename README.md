@@ -68,4 +68,3 @@ Patent: hardware acceleration of data transformation (WO2021037341 / US11748254)
 - [DifferentiableABS](https://github.com/ZiluTian/DifferentiableABS): differentiable, staged agent-based simulation in Scala
 - [DesignConceptsInPL](https://github.com/ZiluTian/DesignConceptsInPL): mini-languages implemented in Scala 3
 - [latex-tutorial-chinese](https://github.com/ZiluTian/latex-tutorial-chinese): a systematic Chinese-language LaTeX tutorial (★ 18)
-- [scheduleForMe](https://github.com/ZiluTian/scheduleForMe): a personal scheduling app in Scala
