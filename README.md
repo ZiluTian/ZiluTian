@@ -29,7 +29,7 @@ I work on AI inference, compilers, and databases. PhD (EPFL).
 <img src="assets/bookshelf.svg" width="720" alt="Seven books on a wooden shelf, newest first, with Matrix on the left. Book links are listed below.">
 
 - **[Matrix](https://zilutian.github.io/Matrix/matrix-book.html)** · A hands-on guide to chip design, from a counter and GPU warps to running Pico-LLM on a simulated tensor tile. [Source and labs](https://github.com/ZiluTian/Matrix).
-- **[concepts-in-cpp](https://ZiluTian.github.io/concepts-in-cpp/)** · Study modern C++20/23/26 through a primer and nine runnable, self-checking chapters. [Source](https://github.com/ZiluTian/concepts-in-cpp).
+- **[Concepts in C++](https://ZiluTian.github.io/concepts-in-cpp/)** · Study modern C++20/23/26 through a primer and nine runnable, self-checking chapters. [Source](https://github.com/ZiluTian/concepts-in-cpp).
 - **[Pipeline Bubbles](https://zilutian.github.io/live-pipeline-bubbles/)** · Watch a live inference engine handle prefill, decode, and batching. [Source](https://github.com/ZiluTian/live-pipeline-bubbles).
 - **[Build your own OS](https://zilutian.github.io/mini-os/)** · Build a C++20 operating system, from the first context switch to HTTP. [Source](https://github.com/ZiluTian/mini-os).
 - **[From BEV to Tokens](https://zilutian.github.io/vlm-book/)** · Follow the tensor shapes from image features to language tokens. [Source](https://github.com/ZiluTian/vlm-book).
